@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://alternatives.stopoverpaying.com/sitemap.xml
+Sitemap: https://absht00.github.io/alternatives-site/sitemap.xml
